@@ -14,11 +14,11 @@ The Linaro Simply Static Theme aims to combine features from the [_jumbo-jekyll-
 - Netlify CMS config file out-of-the-box
 
 ## Theme Gems 
-- jekyll (version 4)
-- jekyll-feed (generates RSS feeds)
-- jekyll-include-cache (cached Jekyll includes)
-- jekyll-tidy (compressed HTML output)
-- japr (Javascript bundles and compression)
-- jekyll_picture_tag (responsive image tag with WEBP support)
-- jekyll-paginate-v2 (pagination for collections/posts)
-- jekyll_amp (Accelerated Mobile Pages support - converts HTML elements to their AMP equivalent)
+- **jekyll** (version 4)
+- **jekyll-feed** (generates RSS feeds)
+- **jekyll-include-cache** (cached Jekyll includes)
+- **jekyll-tidy** (compressed HTML output)
+- **japr** (Javascript bundles and compression)
+- **jekyll_picture_tag** (responsive image tag with WEBP support)
+- **jekyll-paginate-v2** (pagination for collections/posts)
+- **jekyll_amp** (Accelerated Mobile Pages support - converts HTML elements to their AMP equivalent)
