@@ -1,0 +1,1 @@
+Linaro Simply Static Theme | Developed by [Kyle Kirkby](https://github.com/kylekirkby) for [Linaro](https://www.linaro.org)'s Static Websites
