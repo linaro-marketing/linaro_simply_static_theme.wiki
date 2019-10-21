@@ -1,6 +1,6 @@
 # Publishing your site
 
-## Builing
+## Building
 
 This section goes into detail on how to build your site ready for deployment.
 
